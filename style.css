@@ -1,0 +1,47 @@
+.maincontainer{
+      padding: 0%;
+}
+.child-1{
+    display:inline-block;
+    width:200px;
+    height:300px;
+    margin:0%;
+    padding: 0%;
+}
+.child-2{
+    display:inline-block;
+    width: 200px;
+    height:300px;
+    margin:0%;
+    padding: 0%;
+}
+.child-3{
+    display:inline-block;
+    width:200px;
+    height:300px;
+    margin:0%;
+    padding: 0%;
+}
+.child-4{
+    display:inline-block;
+    width:200px;
+    height:300px;
+    margin:0%;
+    padding: 0%;
+}
+img{
+    width:200px;
+    height:150px;
+    margin:0%;
+    padding: 0%;
+    
+}
+p{
+    width:200px;
+    height:75px;
+   
+}
+h3{
+    width:100px;
+    height:75px;
+}
